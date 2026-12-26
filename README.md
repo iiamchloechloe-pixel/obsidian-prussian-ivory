@@ -1,5 +1,9 @@
 # Prussian Ivory — Obsidian 典藏级配色主题
 
+Prussian Ivory pairs Prussian blue and deep red accents with a warm ivory reading surface. It also includes a dark blue mode and optional customization through Style Settings.
+
+![Dark mode preview](./screenshot-dark.png)
+
 基于**经典·高级感**三色体系打造的 Obsidian 主题，以古典精装书册般的版式组织笔记，原生支持**浅色 / 深色双模式**及 **Style Settings** 插件深度定制。
 
 ![Prussian Ivory 浅色预览](./screenshot.png)

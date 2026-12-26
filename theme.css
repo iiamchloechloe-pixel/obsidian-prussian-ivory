@@ -888,8 +888,6 @@ body.pi-minimal-headings .inline-title {
 .cm-s-obsidian span.cm-highlight {
   padding: 0.06em 0.3em;
   border-radius: 3px;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
 }
 
 .theme-light .markdown-rendered mark,
@@ -904,32 +902,12 @@ body.pi-minimal-headings .inline-title {
   border-bottom: 1.5px solid rgba(235, 117, 115, 0.55);
 }
 
-/* Links — Interactive Prussian ↔ Cartier Dialogue */
+/* Links */
 .markdown-rendered a,
 .cm-s-obsidian span.cm-hmd-internal-link,
 .cm-s-obsidian span.cm-url {
   text-underline-offset: 3px;
-  text-decoration-color: rgba(var(--pi-primary-accent-rgb), 0.38);
-  transition: color var(--anim-duration-fast) ease,
-              text-decoration-color var(--anim-duration-fast) ease;
-}
-
-.theme-dark .markdown-rendered a,
-.theme-dark .cm-s-obsidian span.cm-hmd-internal-link {
-  text-decoration-color: rgba(118, 181, 236, 0.4);
-}
-
-.markdown-rendered a:hover,
-.cm-s-obsidian span.cm-hmd-internal-link:hover {
-  text-decoration-color: currentColor;
-}
-
-.markdown-rendered a.external-link {
-  text-decoration-color: rgba(164, 36, 35, 0.42);
-}
-
-.theme-dark .markdown-rendered a.external-link {
-  text-decoration-color: rgba(235, 117, 115, 0.45);
+  transition: color var(--anim-duration-fast) ease;
 }
 
 /* Active Line Subtle Tint in Live Preview */
